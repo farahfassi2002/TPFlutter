@@ -1,18 +1,18 @@
 import 'package:flutter/material.dart';
 
-class HomePage extends StatefulWidget {
-  const HomePage({super.key});
+class ProduitDetailPage extends StatefulWidget {
+  const ProduitDetailPage({super.key});
 
   @override
-  State<HomePage> createState() => _MyWidgetState();
+  State<ProduitDetailPage> createState() => _MyWidgetState();
 }
 
-class _MyWidgetState extends State<HomePage> {
+class _MyWidgetState extends State<ProduitDetailPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text("Page d'accueil"),
+        title: Text("Page de détails du produit"),
         centerTitle: true,
         backgroundColor: Colors.blue,
       ),
